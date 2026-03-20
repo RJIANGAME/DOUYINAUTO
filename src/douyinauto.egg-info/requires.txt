@@ -1,4 +1,0 @@
-playwright<2,>=1.45
-
-[dev]
-pytest<9,>=8.0
