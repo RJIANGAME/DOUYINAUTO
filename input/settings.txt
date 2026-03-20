@@ -1,0 +1,17 @@
+# key=value
+top_n=2
+headless=false
+browser_profile_dir=state/browser-profile
+douyin_post_verify_wait_seconds=15
+candidate_pool_multiplier=5
+downloader_backend=savetik_browser
+apify_actor=easyapi/douyin-video-downloader
+download_timeout_seconds=120
+savetik_retry_attempts=3
+savetik_retry_wait_seconds=15
+max_video_duration_seconds=180
+instagram_publish_enabled=true
+instagram_profile_dir=state/instagram-profile
+instagram_publish_timeout_seconds=240
+instagram_duplicate_scan_count=3
+delete_video_after_instagram_publish=true
